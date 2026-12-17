@@ -1,0 +1,8 @@
+{
+  "name": "KrishiConnect AI",
+  "description": "From Farm to Market – Smarter, Faster and Fairer. AI-powered agricultural marketplace connecting farmers and FPOs directly with consumers, bulk buyers, and delivery partners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
